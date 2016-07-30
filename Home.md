@@ -5,7 +5,7 @@ TODO: Goal in more technical terms.
 
 ## Links
 * [EIP74: reasonable RSA verification](https://github.com/ethereum/EIPs/issues/74)
-* [EIP24: Properties of "Token" contracts](https://github.com/ethereum/EIPs/issues/20)
+* [EIP24: properties of standard "token" contracts](https://github.com/ethereum/EIPs/issues/20)
 * [Identity verification of Estonian eID-s within contractspace](https://github.com/oraclize/dapp-proof-of-identity/)
  * [blogpost 1](http://blog.oraclize.it/2016/04/27/proof-of-identity-on-ethereum/)
  * [blogpost 2](http://blog.oraclize.it/2016/07/25/identity-on-the-blockchain-chapter-2/)
